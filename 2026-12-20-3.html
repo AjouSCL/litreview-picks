@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>논문 선택 2026-12-20-3</title>
+<style>
+:root{--bg:#fff;--fg:#1d1f23;--mute:#6b7078;--line:#e4e6ea;--card:#f7f8fa;--acc:#1a4c8b;--on:#e8f0fb}
+@media (prefers-color-scheme:dark){:root{--bg:#16181c;--fg:#e6e8eb;--mute:#9aa0a8;--line:#2c3036;--card:#1e2126;--acc:#7fb0ff;--on:#1f2d42}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+main{max-width:820px;margin:0 auto;padding:16px 16px 110px}h1{font-size:19px;margin:8px 0 2px}.sub{color:var(--mute);font-size:13px;margin-bottom:14px}
+label{display:flex;gap:12px;padding:14px;margin:0 0 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer}
+label:has(input:checked){background:var(--on);border-color:var(--acc)}
+input{width:20px;height:20px;flex:none;margin-top:3px;accent-color:var(--acc)}
+.t{font-weight:600}.t a{color:var(--acc);text-decoration:none}.m{color:var(--mute);font-size:13px}.g{margin-top:6px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:12px 16px}
+.bar div{max-width:820px;margin:0 auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button{font:inherit;padding:9px 16px;border-radius:8px;border:1px solid var(--acc);background:var(--acc);color:var(--bg);cursor:pointer}
+button.alt{background:transparent;color:var(--acc)}button:disabled{opacity:.4;cursor:default}.n{margin-right:auto}
+#msg{display:none;width:100%;font-size:13px;color:var(--mute)}
+h2{font-size:16px;margin:26px 0 4px}h2+.sub{margin-bottom:10px}
+</style></head><body><main>
+<h1>논문 선택 — 2026-12-20-3</h1>
+<div class="sub">체크하고 아래 「보내기」를 누르면 DOI 목록이 채워진 메일 작성창이 뜹니다. <b>전송</b>하면 5분 안에 접수 확인 메일이 옵니다.</div>
+<h2>신규 3편</h2><div class="sub">체크하면 전문을 받아 노트를 씁니다.</div>
+<label><input type="checkbox" value="10.1016/j.autcon.2026.107441"><div><div class="t">1. <a href="https://doi.org/10.1016/j.autcon.2026.107441" target="_blank">Geometry-guided lie-group transformer for articulated mining-shovel bucket pose estimation</a></div><div class="m">Lin Bi, Wei Xie, Sijia Deng · Automation in Construction · 2027-02 #컴퓨터비전</div><div class="g">자율 굴착(mining shovel) 적재 제어에 필요한 버킷 상태를 RGB 이미지 한 장으로 추정하는 문제를 다룬다. 관절형 CAD 모델과 보정된 카메라로 point-wise reprojection residual과 Jacobian을 구하고, 이를 Transformer로 모아 SE(3) 지수사상으로 자세를 보정해 6-DoF pose와 버킷 개폐각을 함께 추정한다. 현장 시험 데이터에서 평균 이동 오차 0.0235 m, 회전 오차 0.37°, 개폐각 오차 0.75°를 얻었고, Gauss-Newton 대비 회전 RMSE는 22.4%, 관절각 RMSE는 29.1% 줄었다.</div></div></label>
+<label><input type="checkbox" value="10.1016/j.engappai.2026.116971"><div><div class="t">2. <a href="https://doi.org/10.1016/j.engappai.2026.116971" target="_blank">Internal view consistency verification in mechanical engineering drawings using object-conditioned soft geometry-guided cross-attention</a></div><div class="m">Zehao Xu, Xiangwen Chen, Jiqian Zheng 외 · Engineering Applications of Artificial Intelligence · 2027-02 #컴퓨터비전</div><div class="g">표준 참조 도면이나 3D 모델 없이 래스터 기계 도면에서 투상도 사이의 정합성 오류를 찾는 문제를 다룬다. 정투상 규칙을 연속 분포로 바꿔 object-conditioned soft geometry-guided cross-attention에 넣고 relative-entropy 제약으로 학습시킨 뒤, 2단계 object detection과 정합성 분류를 하나의 pipeline으로 묶었다. 초록이 잘려 있어 성능 수치는 확인되지 않는다.</div></div></label>
+<label><input type="checkbox" value="10.1016/j.engappai.2026.116997"><div><div class="t">3. <a href="https://doi.org/10.1016/j.engappai.2026.116997" target="_blank">Physics-informed surrogate-critic optimisation: A generative framework for simulation-driven component optimisation</a></div><div class="m">Andreas Arnold · Engineering Applications of Artificial Intelligence · 2027-02 </div><div class="g">solver gradient를 구할 수 없는 고충실도 시뮬레이터에서 구조 부재의 형상·위상 최적화를 하는 문제를 다룬다. 작은 generator가 구조 후보를 만들면 neural surrogate가 절점 변위를 예측해 compliance를 계산하고, 유한요소 해석 결과로 surrogate를 다시 학습시키는 physics-informed active learning 방식을 쓴다. 2D 선형탄성 벤치마크 세 개에서 시험했는데, 변수가 4개인 타원 문제는 기존 직접 방법이 더 효율적이었고 L-bracket 결과는 초록이 잘려 확인되지 않는다.</div></div></label>
+</main>
+<div class="bar"><div><span class="n"><b id="n">0</b>편 선택</span>
+<button id="gm" disabled>Gmail로 보내기</button><button id="ap" class="alt" disabled>메일 앱으로 보내기</button>
+<span id="msg">작성창이 열렸으면 <b>전송</b>을 눌러야 접수됩니다. 5분 안에 「접수」 확인 메일이 옵니다. 안 오면 다른 버튼으로 다시 보내세요.</span></div></div>
+<script>
+const TO="bjchoi13@gmail.com", ME="bchoi@ajou.ac.kr", KEY="2026-12-20-3", K="picks-"+KEY, OLD=false;
+const boxes=[...document.querySelectorAll("input")], gm=document.getElementById("gm"), ap=document.getElementById("ap");
+try{const s=JSON.parse(localStorage.getItem(K)||"[]");boxes.forEach(b=>b.checked=s.includes(b.value))}catch(e){}
+const sel=()=>boxes.filter(b=>b.checked).map(b=>b.value);
+function upd(){const d=sel();document.getElementById("n").textContent=d.length;
+  gm.disabled=ap.disabled=!d.length&&!OLD;   // 검토 칸이 있으면 0편도 보낼 수 있다(전부 지움)
+  try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}}
+boxes.forEach(b=>b.addEventListener("change",upd));upd();
+const su=()=>"[논문선택] "+KEY+" "+sel().length+"편", body=()=>sel().join("\n")+"\n", q=encodeURIComponent;
+const done=()=>document.getElementById("msg").style.display="block";
+// 폰에서는 Gmail 웹 작성창 주소가 앱·받은편지함으로 넘어가며 내용을 잃는다(2026-09-27 실측). 메일 앱을 주 버튼으로.
+if(matchMedia("(pointer:coarse)").matches){gm.className="alt";ap.className="";gm.parentNode.insertBefore(ap,gm)}
+gm.onclick=()=>{done();window.open("https://mail.google.com/mail/?authuser="+q(ME)+"&view=cm&fs=1&to="+q(TO)+"&su="+q(su())+"&body="+q(body()),"_blank")};
+ap.onclick=()=>{done();location.href="mailto:"+TO+"?subject="+q(su())+"&body="+q(body())};
+</script></body></html>
